@@ -76,4 +76,4 @@ def connect_and_create_db():
             print("Connection closed.")
 
 if __name__ == "__main__":
-    connect_and_create_db()
+    connect_and_create_db() 
